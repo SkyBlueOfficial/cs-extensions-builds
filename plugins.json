@@ -2,8 +2,8 @@
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=allanime.to&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 46813,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 46705,
         "status": 1,
         "language": "en",
         "authors": [
@@ -15,14 +15,14 @@
         ],
         "version": 9,
         "internalName": "AllAnimeProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AllAnimeProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AllAnimeProvider.cs3",
         "name": "AllAnimeProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=allmoviesforyou.net&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 14158,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 14139,
         "status": 1,
         "language": "en",
         "authors": [
@@ -34,14 +34,14 @@
         ],
         "version": 2,
         "internalName": "AllMoviesForYouProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AllMoviesForYouProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AllMoviesForYouProvider.cs3",
         "name": "AllMoviesForYouProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=aniflix.pro&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 24984,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 24961,
         "status": 0,
         "language": "en",
         "authors": [
@@ -54,14 +54,14 @@
         ],
         "version": 1,
         "internalName": "AniflixProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AniflixProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AniflixProvider.cs3",
         "name": "AniflixProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animeflick.net&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 9839,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 9818,
         "status": 0,
         "language": "en",
         "authors": [
@@ -73,14 +73,14 @@
         ],
         "version": 1,
         "internalName": "AnimeFlickProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AnimeFlickProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AnimeFlickProvider.cs3",
         "name": "AnimeFlickProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animekisa.in&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 12721,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 12713,
         "status": 0,
         "language": "en",
         "authors": [
@@ -93,13 +93,13 @@
         ],
         "version": 1,
         "internalName": "AnimekisaProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AnimekisaProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AnimekisaProvider.cs3",
         "name": "AnimekisaProvider"
     },
     {
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 34159,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 34134,
         "status": 1,
         "language": "en",
         "authors": [
@@ -112,14 +112,14 @@
         ],
         "version": 2,
         "internalName": "AnimePaheProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AnimePaheProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AnimePaheProvider.cs3",
         "name": "AnimePaheProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asiaflix.app&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 17850,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 17829,
         "status": 0,
         "language": "en",
         "authors": [
@@ -131,14 +131,14 @@
         ],
         "version": 1,
         "internalName": "AsiaFlixProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/AsiaFlixProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/AsiaFlixProvider.cs3",
         "name": "AsiaFlixProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ask4movie.mx&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 13534,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 13472,
         "status": 1,
         "language": "en",
         "authors": [
@@ -151,14 +151,14 @@
         ],
         "version": 4,
         "internalName": "Ask4Movie",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/Ask4Movie.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/Ask4Movie.cs3",
         "name": "Ask4Movie"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=bflix.ru&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 22313,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 22402,
         "status": 0,
         "language": "en",
         "authors": [
@@ -166,14 +166,14 @@
         ],
         "version": 1,
         "internalName": "BflixProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/BflixProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/BflixProvider.cs3",
         "name": "BflixProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 30113,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 30092,
         "status": 0,
         "language": "en",
         "authors": [
@@ -187,14 +187,14 @@
         "version": 5,
         "internalName": "Crunchyroll",
         "description": "The Crunchyroll provider allows you to watch all the shows that are on Crunchyroll.",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/Crunchyroll.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/Crunchyroll.cs3",
         "name": "Crunchyroll"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=bestdubbedanime.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 16975,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 17616,
         "status": 1,
         "language": "en",
         "authors": [
@@ -204,16 +204,16 @@
             "AnimeMovie",
             "Anime"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "DubbedAnimeProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/DubbedAnimeProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/DubbedAnimeProvider.cs3",
         "name": "DubbedAnimeProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=eja.tv&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 10068,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 10051,
         "status": 1,
         "language": "en",
         "authors": [
@@ -224,34 +224,35 @@
         ],
         "version": 1,
         "internalName": "EjaTv",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/EjaTv.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/EjaTv.cs3",
         "name": "EjaTv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=gogoanime.lu&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 24845,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 24889,
         "status": 1,
         "language": "en",
         "authors": [
-            
+            "Cloudburst, Aryan Invader"
         ],
         "tvTypes": [
             "AnimeMovie",
             "Anime",
             "OVA"
         ],
-        "version": 1,
+        "version": 3,
         "internalName": "GogoanimeProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/GogoanimeProvider.cs3",
+        "description": "Anime from Anitaku (formerly GoGo Anime)",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/GogoanimeProvider.cs3",
         "name": "GogoanimeProvider"
     },
     {
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 8362,
-        "status": 1,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 8346,
+        "status": 0,
         "language": "en",
         "authors": [
             
@@ -261,14 +262,14 @@
         ],
         "version": 1,
         "internalName": "HDMProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/HDMProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/HDMProvider.cs3",
         "name": "HDMProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ihavenotv.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 11518,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 11501,
         "status": 1,
         "language": "en",
         "authors": [
@@ -281,14 +282,14 @@
         ],
         "version": 1,
         "internalName": "IHaveNoTvProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/IHaveNoTvProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/IHaveNoTvProvider.cs3",
         "name": "IHaveNoTvProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kawaiifu.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 13885,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 13857,
         "status": 1,
         "language": "en",
         "authors": [
@@ -300,14 +301,14 @@
         ],
         "version": 1,
         "internalName": "KawaiifuProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/KawaiifuProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/KawaiifuProvider.cs3",
         "name": "KawaiifuProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kimcartoon.li&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 11505,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 11482,
         "status": 1,
         "language": "en",
         "authors": [
@@ -318,14 +319,14 @@
         ],
         "version": 1,
         "internalName": "KimCartoonProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/KimCartoonProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/KimCartoonProvider.cs3",
         "name": "KimCartoonProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=melomovie.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 12383,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 12400,
         "status": 1,
         "language": "en",
         "authors": [
@@ -337,13 +338,13 @@
         ],
         "version": 1,
         "internalName": "MeloMovieProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/MeloMovieProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/MeloMovieProvider.cs3",
         "name": "MeloMovieProvider"
     },
     {
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 32541,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 32431,
         "status": 1,
         "language": "en",
         "authors": [
@@ -356,14 +357,14 @@
         ],
         "version": 10,
         "internalName": "NginxProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/NginxProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/NginxProvider.cs3",
         "name": "NginxProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=9anime.id&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 35927,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 35884,
         "status": 0,
         "language": "en",
         "authors": [
@@ -375,15 +376,15 @@
         ],
         "version": 1,
         "internalName": "NineAnimeProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/NineAnimeProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/NineAnimeProvider.cs3",
         "name": "NineAnimeProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=olgply.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 5914,
-        "status": 1,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 5924,
+        "status": 0,
         "language": "en",
         "authors": [
             "Blatzar"
@@ -395,14 +396,14 @@
         "version": 4,
         "internalName": "OlgplyProvider",
         "description": "Uses TMDB",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/OlgplyProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/OlgplyProvider.cs3",
         "name": "OlgplyProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.2embed.to&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 61464,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 58992,
         "status": 1,
         "language": "en",
         "authors": [
@@ -414,17 +415,17 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 14,
+        "version": 18,
         "internalName": "SflixProvider",
-        "description": "Due to the video host changing encryption methods extremely often these extensions might not work perfectly. Also includes Dopebox, Solarmovie, Zoro, HDToday and 2embed",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/SflixProvider.cs3",
+        "description": "Due to the video host changing encryption methods extremely often these extensions might not work perfectly. Includes DopeBox, SolarMovie, AniWatch (Zoro) and HDToday",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/SflixProvider.cs3",
         "name": "SflixProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=secretlink.xyz&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 18354,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 18342,
         "status": 1,
         "language": "en",
         "authors": [
@@ -436,14 +437,14 @@
         ],
         "version": 1,
         "internalName": "SoaptwoDayProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/SoaptwoDayProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/SoaptwoDayProvider.cs3",
         "name": "SoaptwoDayProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.stremio.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 21034,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 21021,
         "status": 1,
         "language": "en",
         "authors": [
@@ -455,14 +456,14 @@
         "version": 2,
         "internalName": "StremioProvider",
         "description": "Allows you to use stremio addons. Requires setup. (Torrents and old api does not work)",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/StremioProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/StremioProvider.cs3",
         "name": "StremioProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.superembed.stream&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 13180,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 13187,
         "status": 0,
         "language": "en",
         "authors": [
@@ -475,14 +476,14 @@
         "version": 4,
         "internalName": "SuperembedProvider",
         "description": "Uses TMDB",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/SuperembedProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/SuperembedProvider.cs3",
         "name": "SuperembedProvider"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/recloudstream/cloudstream-extensions/master/SuperStream/icon.png",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 55587,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 55968,
         "status": 1,
         "language": "en",
         "authors": [
@@ -494,16 +495,16 @@
             "AnimeMovie",
             "TvSeries"
         ],
-        "version": 8,
+        "version": 9,
         "internalName": "SuperStream",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/SuperStream.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/SuperStream.cs3",
         "name": "SuperStream"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tenshi.moe&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 17251,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 17240,
         "status": 0,
         "language": "en",
         "authors": [
@@ -517,15 +518,15 @@
         ],
         "version": 2,
         "internalName": "TenshiProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/TenshiProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/TenshiProvider.cs3",
         "name": "TenshiProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=theflix.to&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 44245,
-        "status": 1,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 44235,
+        "status": 0,
         "language": "en",
         "authors": [
             
@@ -536,14 +537,14 @@
         ],
         "version": 2,
         "internalName": "TheFlixToProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/TheFlixToProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/TheFlixToProvider.cs3",
         "name": "TheFlixToProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=trailers.to&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 21426,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 21429,
         "status": 0,
         "language": "en",
         "authors": [
@@ -558,13 +559,13 @@
         ],
         "version": 1,
         "internalName": "TrailersTwoProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/TrailersTwoProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/TrailersTwoProvider.cs3",
         "name": "TrailersTwoProvider"
     },
     {
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 5144,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 5147,
         "status": 1,
         "language": "en",
         "authors": [
@@ -576,13 +577,13 @@
         ],
         "version": 2,
         "internalName": "VidSrcProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/VidSrcProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/VidSrcProvider.cs3",
         "name": "VidSrcProvider"
     },
     {
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 63594,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 63456,
         "status": 1,
         "language": "en",
         "authors": [
@@ -594,17 +595,17 @@
             "AnimeMovie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "VidstreamBundle",
         "description": "Includes many providers with the same layout as Vidstream",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/VidstreamBundle.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/VidstreamBundle.cs3",
         "name": "VidstreamBundle"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.vmovee.watch&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 9699,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 9719,
         "status": 0,
         "language": "en",
         "authors": [
@@ -616,15 +617,15 @@
         ],
         "version": 1,
         "internalName": "VMoveeProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/VMoveeProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/VMoveeProvider.cs3",
         "name": "VMoveeProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.wcostream.com&sz=%size%",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/user/repo",
-        "fileSize": 16186,
-        "status": 1,
+        "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
+        "fileSize": 16159,
+        "status": 0,
         "language": "en",
         "authors": [
             
@@ -637,7 +638,7 @@
         ],
         "version": 3,
         "internalName": "WatchCartoonOnlineProvider",
-        "url": "https://raw.githubusercontent.com/user/repo/builds/WatchCartoonOnlineProvider.cs3",
+        "url": "https://codeberg.org/cloudstream/cloudstream-extensions/raw/branch/builds/WatchCartoonOnlineProvider.cs3",
         "name": "WatchCartoonOnlineProvider"
     }
 ]
