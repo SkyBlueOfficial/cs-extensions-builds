@@ -4,7 +4,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
         "fileSize": 46705,
-        "status": 1,
+        "status": 0,
         "language": "en",
         "authors": [
             
@@ -23,7 +23,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
         "fileSize": 14139,
-        "status": 1,
+        "status": 0,
         "language": "en",
         "authors": [
             
@@ -232,7 +232,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
         "fileSize": 24889,
-        "status": 1,
+        "status": 0,
         "language": "en",
         "authors": [
             "Cloudburst, Aryan Invader"
@@ -344,7 +344,7 @@
     {
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
-        "fileSize": 32431,
+        "fileSize": 32432,
         "status": 1,
         "language": "en",
         "authors": [
@@ -404,7 +404,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
         "fileSize": 58992,
-        "status": 1,
+        "status": 0,
         "language": "en",
         "authors": [
             
@@ -566,7 +566,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/cloudstream/cloudstream-extensions",
         "fileSize": 5147,
-        "status": 1,
+        "status": 0,
         "language": "en",
         "authors": [
             
